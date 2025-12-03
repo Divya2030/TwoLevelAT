@@ -1,0 +1,66 @@
+{
+    "espresso": {
+        "lookups": 1109.0,
+        "mispreds": 426.0,
+        "correct": 1510.0,
+        "cond": 1109.0,
+        "updates": 1936.0,
+        "accuracy": 77.995868
+    },
+    "gcc_like": {
+        "lookups": 1109.0,
+        "mispreds": 426.0,
+        "correct": 1510.0,
+        "cond": 1109.0,
+        "updates": 1936.0,
+        "accuracy": 77.995868
+    },
+    "tomcatv": {
+        "lookups": 1109.0,
+        "mispreds": 426.0,
+        "correct": 1510.0,
+        "cond": 1109.0,
+        "updates": 1936.0,
+        "accuracy": 77.995868
+    },
+    "fpppp": {
+        "lookups": 1109.0,
+        "mispreds": 426.0,
+        "correct": 1510.0,
+        "cond": 1109.0,
+        "updates": 1936.0,
+        "accuracy": 77.995868
+    },
+    "eqntott": {
+        "lookups": 1109.0,
+        "mispreds": 426.0,
+        "correct": 1510.0,
+        "cond": 1109.0,
+        "updates": 1936.0,
+        "accuracy": 77.995868
+    },
+    "doduc": {
+        "lookups": 1109.0,
+        "mispreds": 426.0,
+        "correct": 1510.0,
+        "cond": 1109.0,
+        "updates": 1936.0,
+        "accuracy": 77.995868
+    },
+    "matrix300": {
+        "lookups": 1109.0,
+        "mispreds": 426.0,
+        "correct": 1510.0,
+        "cond": 1109.0,
+        "updates": 1936.0,
+        "accuracy": 77.995868
+    },
+    "li": {
+        "lookups": 1109.0,
+        "mispreds": 426.0,
+        "correct": 1510.0,
+        "cond": 1109.0,
+        "updates": 1936.0,
+        "accuracy": 77.995868
+    }
+}
