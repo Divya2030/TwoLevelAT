@@ -15,47 +15,6 @@ It includes:
 
 This repository produces accuracy/misprediction graphs similar in spirit to the MICRO-24 paper.
 
-
-
----
-
-# 📁 Directory Structure
-
-TwoLevelAT/
-├── gem5_patch/ # gem5 predictor patch
-│ ├── src/cpu/pred/TwoLevelAT.hh
-│ ├── src/cpu/pred/TwoLevelAT.cc
-│ └── src/cpu/pred/TwoLevelAT.py
-│
-├── workloads/ # C workloads (SPEC-like synthetic)
-│ ├── doduc.c
-│ ├── eqntott.c
-│ ├── espresso.c
-│ ├── fpppp.c
-│ ├── gcc_like.c
-│ ├── li.c
-│ ├── matrix300.c
-│ └── tomcatv.c
-│
-├── spec_bin/ # compiled workload binaries
-│
-├── results/ # per-benchmark gem5 output directories
-│
-├── scripts/ # automation scripts
-│ ├── build_workloads.sh
-│ ├── run_all_benchmarks.sh
-│ ├── parse_stats.py
-│ └── plot_results.py
-│
-├── results.json # merged statistics
-├── accuracy.png # generated plot
-├── mispreds.png # generated plot
-├── lookups.png # generated plot
-└── README.md
-
-
-
-
 ---
 
 # ⚙️ 1. Install & Patch gem5
